@@ -1,0 +1,13 @@
+{
+  "name": "docker-cicd-security",
+  "version": "1.0.0",
+  "description": "Docker CI/CD and vulnerability scanning demo",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --check app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
